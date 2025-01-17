@@ -1,6 +1,6 @@
 # Installation of System
 ## Description
-
+Re-do almost everything from SYS-255 :)
 
 ## Useful Commands
 ### sconfig
