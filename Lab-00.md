@@ -39,14 +39,24 @@ Make sure the VMs have the correct adapter settings. fw01 should have both WAN a
 1. Basic configuration
 * Addresses
 * Hostname
-* Join to domain
-2. Reboot and sign in via domain
+* Join to domain  
+2. Reboot and sign in via domain  
 3. Install Remote Server Administration Tools on mgmt01  
 Role Administration Tools
 * AD DS and AD LDS Tools
 * DHCP Server Tools
 * DNS Server Tools
-* File Services Tools
+* File Services Tools  
+4. Create domain users
+* Named User
+* Named Admin  
+5. DNS Records
+* A Records
+* PTR Records
+
+### Join wks01 to the domain
+1. Change DNS address
+2. Change wks01 from being in a workgroup to the nathan.local domain
 
 
 ## Useful Commands
