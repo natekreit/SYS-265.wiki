@@ -29,7 +29,13 @@ Make sure the VMs have the correct adapter settings. fw01 should have both WAN a
 * Addresses
 * Change password
 * Hostname
+2. Use Powershell commands to install AD services and install the forest
+* Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+* Install-ADDSForest -DomainName nathan.local
+3. Make sure you are the domain admin now
+* whoami
 
+#### Configure mgmt01
 
 ## Useful Commands
 ### sconfig
