@@ -24,6 +24,8 @@ Make sure the VMs have the correct adapter settings. fw01 should have both WAN a
 * New named admin account
 2. Then configure fw01 from https://_fw01.IP.Address_
 
+###
+
 
 ## Useful Commands
 ### sconfig
