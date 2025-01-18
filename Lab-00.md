@@ -11,16 +11,18 @@ Take your snapshots for all VMs or suffer the consequences!
 Make sure the VMs have the correct adapter settings. fw01 should have both WAN and LAN adapters. All other VMs so far are only on the LAN so make sure they have the LAN adapter.
 
 ### Configure fw01
+1. Set LAN and WAN adapters
 * Set em0 adapter to be the WAN adapter
 * Set em1 adapter to be the LAN adapter
-Configure the IP Addresses accordingly
-Ping google to test connectivity
+2. Configure the IP Addresses accordingly
+3. Ping google to test connectivity
 
 ### Setup wks01
+1. Basic wks01 setup
 * Hostname
 * Addresses
 * New named admin account
-Then configure fw01 from https://_fw01.IP.Address_
+2. Then configure fw01 from https://_fw01.IP.Address_
 
 
 ## Useful Commands
