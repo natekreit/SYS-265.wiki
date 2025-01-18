@@ -35,7 +35,19 @@ Make sure the VMs have the correct adapter settings. fw01 should have both WAN a
 3. Make sure you are the domain admin now
 * whoami
 
-#### Configure mgmt01
+### Configure mgmt01
+1. Basic configuration
+* Addresses
+* Hostname
+* Join to domain
+2. Reboot and sign in via domain
+3. Install Remote Server Administration Tools on mgmt01
+* Role Administration Tools
+** AD DS and AD LDS Tools
+** DHCP Server Tools
+** DNS Server Tools
+** File Services Tools
+
 
 ## Useful Commands
 ### sconfig
