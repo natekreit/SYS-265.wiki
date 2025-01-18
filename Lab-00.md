@@ -67,4 +67,25 @@ System configuration for Windows Server Core (AD)
 Install AD on Windows server core (AD)
 
 ### Install-ADDSForest -DomainName nathan.local
-Install the forest on the AD (AD)
+Install the forest on the AD (AD).
+
+### GET-ADComputer -Filter *
+Displays the hosts connected to AD.
+
+### Get-ADUser -filter 'Name -like "nath*"' -Properties MemberOf
+Useful for searching for AD users to see who has what accounts and access.
+
+### Get-DnsClientServerAddress
+Displays that the DNS server is on the 10.0.5.5 host.
+
+### Get-DnsServerResourceRecord -ZoneName nathan.local -ComputerName ad01-nathan -RRType A
+Displays all the A records on a host.
+
+### Get-DnsServerResourceRecord -ZoneName "5.0.10.in-addr.arpa" -ComputerName ad01-nathan -RRType PTR
+Displays all the PTR records on a host.
+
+### Test-NetConnection champlain.edu -TraceRoute -Hops 3
+Traceroute for powershell with 3 hops.
+
+### tracert -h3 champlain.edu
+Traceroute for cmd with 3 hops.
