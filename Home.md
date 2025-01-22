@@ -9,5 +9,6 @@
 | fw01-nathan LAN | 10.0.5.2    | IP address of the LAN gateway           |
 | mgmt01-nathan   | 10.0.5.10   | Used for managing AD                    |
 | ad01-nathan     | 10.0.5.5    | Used for controlling the domain         |
+| web01-nathan    | 10.0.5.200  | Web server                              |
 | WAN             | 10.0.17.107 | IP address of my workstation on the WAN |
 | Upstream GW     | 10.0.17.2   | IP address of the WAN Gateway           |
