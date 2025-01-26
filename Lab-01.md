@@ -73,3 +73,6 @@
 * snmpwalk -Os -c SYS265 -v2c web01-nathan system
 
 # SNMP
+* Used for managing and monitoring devices on a connected IP network
+* SNMP uses UDP port number 161
+* Can be used to detect network faults
