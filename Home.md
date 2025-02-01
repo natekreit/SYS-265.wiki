@@ -5,7 +5,7 @@
 
 | Connection      | IP address  | Description                             |
 |-----------------|-------------|-----------------------------------------|
-| wks01-nathan    | 10.0.5.100  | Used for testing things as a user       |
+| wks01-nathan    | 10.0.5.150  | Used for testing things as a user       |
 | fw01-nathan LAN | 10.0.5.2    | IP address of the LAN gateway           |
 | mgmt01-nathan   | 10.0.5.10   | Used for managing AD                    |
 | ad01-nathan     | 10.0.5.5    | Used for controlling the domain         |
