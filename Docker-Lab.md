@@ -15,7 +15,7 @@ This is an Ubuntu machine.
 * add 'addresses: [addresses]'
 * add 'gateway4: [default gateway]
 * add 'nameservers:
-* *      addresses: [nameservers]
+* *      addresses: [nameservers]'
 2. sudo netplan try 
 3. ip a   (check network config)
 
