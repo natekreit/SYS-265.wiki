@@ -21,3 +21,5 @@ This is an Ubuntu machine.
 
 
 ### Change hostname
+1. hostnamectl set-hostname [hostname]
+
