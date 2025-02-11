@@ -34,9 +34,19 @@ This is an Ubuntu machine.
 5. sudo apt install docker-ce
 6. sudo systemctl status docker
 
+## Set user able to execute docker
+1. sudo usermod -aG docker ${USER}
+2. su - ${USER}
+3. groups
+
 
 ## Install docker compose
 1. sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 2. sudo chmod +x /usr/local/bin/docker-compose
 3. docker-compose --version
 
+## Create a yaml file for docker
+1. Go to github
+2. Find what you want
+3. Copy the raw
+4. paste it into a docker-compose.yml file
