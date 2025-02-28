@@ -10,3 +10,6 @@ Use the following Powershell commands for AD GPO's
 
 ### Remove OU
 >     Remove-ADOrganizationalUnit -Identity "OU=OU_NAME,DC=DOMAIN_NAME,DC=local" -Recursive -Confirm:$false
+
+### Search Eventlogs
+>     Get-EventLog -LogName System -InstanceID [EVENT_ID_NUM]
